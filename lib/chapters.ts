@@ -15,7 +15,7 @@ export const chapters: Chapter[] = [
   { slug: 'entourage', number: '04', lead: 'The', em: 'Entourage', nav: 'Entourage', blurb: 'Our parents, our party, and the sponsors who bless this union.', photo: '/gallery/shoot/dsc08259.jpg' },
   { slug: 'gallery', number: '06', lead: 'The', em: 'Photoshoot', nav: 'Gallery', blurb: 'A few frames from our engagement.', photo: '/gallery/shoot/dsc08319.jpg' },
   { slug: 'gifts', number: '07', lead: 'A Note', em: 'from Us', nav: 'Gifts', blurb: 'Your presence is the gift. A word on anything more.', photo: '/gallery/shoot/dsc09108.jpg' },
-  { slug: 'rsvp', number: '08', lead: 'Will you', em: 'join us?', nav: 'RSVP', blurb: 'Kindly respond by December 9. Seats are reserved by name.', photo: '/gallery/shoot/dsc08697.jpg' },
+  { slug: 'rsvp', number: '08', lead: 'Will you', em: 'join us?', nav: 'RSVP', blurb: 'Kindly respond by December 27. Seats are reserved by name.', photo: '/gallery/shoot/dsc08697.jpg' },
 ];
 
 export function getChapter(slug: string) {

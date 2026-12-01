@@ -35,7 +35,7 @@ export default function Hero({ guestName, base }: { guestName?: string; base: st
         </div>
         <div className="hero-actions enter">
           <Link className="btn btn-ink" href={`${base}/rsvp`}>
-            Respond by December 9
+            Respond by December 27
           </Link>
           <Link className="btn btn-glass" href={`${base}/details`}>
             See the day’s plan
