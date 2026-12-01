@@ -184,6 +184,7 @@ body.is-sealed [data-enter] .enter, body.is-sealed [data-enter] img { animation-
     transition: opacity .3s var(--ease-out), transform .3s var(--ease-out), visibility 0s .3s;
   }
   .topbar-nav.is-open { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+  body.menu-open .topbar { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--paper); }
   .topbar-nav a {
     font-family: var(--display); font-size: clamp(1.8rem, 7vw, 2.6rem); font-weight: 300;
     letter-spacing: -.01em; text-transform: none; padding: .7rem 0; border-bottom: 1px solid var(--line);
