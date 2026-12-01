@@ -1,5 +1,23 @@
 import Chapter from './Chapter';
-import { principalSponsors, secondarySponsors } from '@/lib/content';
+import { massOfferers, principalSponsors, secondarySponsors } from '@/lib/content';
+
+function RoleList({ title, items }: { title: string; items: { role: string; names: string[] }[] }) {
+  return (
+    <div>
+      <h3 className="sub">{title}</h3>
+      <ul className="couples couples-secondary">
+        {items.map((s) => (
+          <li key={s.role}>
+            <b>{s.role}</b>
+            {s.names.map((n) => (
+              <span key={n}>{n}</span>
+            ))}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 export default function Sponsors() {
   return (
@@ -25,17 +43,10 @@ export default function Sponsors() {
           </li>
         ))}
       </ul>
-      <h3 className="sub">Secondary Sponsors</h3>
-      <ul className="couples couples-secondary">
-        {secondarySponsors.map((s) => (
-          <li key={s.role}>
-            <b>{s.role}</b>
-            <span>
-              {s.pair[0]} <span>&amp;</span> {s.pair[1]}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <div className="offerings">
+        <RoleList title="Secondary Sponsors" items={secondarySponsors} />
+        <RoleList title="Mass Offerers" items={massOfferers} />
+      </div>
     </Chapter>
   );
 }

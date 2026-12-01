@@ -16,7 +16,7 @@ export default function Attire() {
       side={<p className="chapter-note">Soft formal, in blush and neutrals. Comfortable enough to dance in, dressed enough for a wedding.</p>}
     >
       <p className="drop">
-        Soft formal, candlelit. Think linen and silk in clay, blush, latte and champagne: slip dresses,
+        Soft formal, candlelit. Think linen and silk in beige, cream and blush: slip dresses,
         flowing gowns, light suits with a warm tie. Encouraged, never required.
       </p>
       <div className="palette" role="list" aria-label="Suggested colour palette">

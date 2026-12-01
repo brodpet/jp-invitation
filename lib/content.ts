@@ -33,16 +33,16 @@ export const schedule: Stop[] = [
     time: '1:30',
     meridiem: 'PM',
     label: 'Guests arrive',
-    venue: 'San Vicente Ferrer Parish Church',
+    venue: 'San Pedro Calungsod Parish Church',
     note: 'Please be seated by 1:50. The bride walks in at two.',
   },
   {
     time: '2:00',
     meridiem: 'PM',
     label: 'Ceremony',
-    venue: 'San Vicente Ferrer Parish Church',
-    address: 'Poblacion, Cataingan, Masbate',
-    mapsQuery: 'San Vicente Ferrer Parish Church Poblacion Cataingan Masbate',
+    venue: 'San Pedro Calungsod Parish Church',
+    address: 'Sto. Niño, Cataingan, Masbate',
+    mapsQuery: 'San Pedro Calungsod Parish Church Sto. Niño Cataingan Masbate',
   },
   {
     time: '3:15',
@@ -53,12 +53,12 @@ export const schedule: Stop[] = [
   {
     time: '4:30',
     meridiem: 'PM',
-    label: 'Cocktails in the garden',
-    venue: 'Kishanta Clubhouse',
-    address: 'Talisay City, Cebu',
-    mapsQuery: 'Kishanta Clubhouse Talisay City Cebu',
+    label: 'Cocktails',
+    venue: 'Bahia Vista Resort',
+    address: 'Curvada, Cataingan, Masbate',
+    mapsQuery: 'Bahia Vista Resort Curvada Cataingan Masbate',
   },
-  { time: '5:30', meridiem: 'PM', label: 'Reception & dinner', venue: 'Kishanta Clubhouse' },
+  { time: '5:30', meridiem: 'PM', label: 'Reception & dinner', venue: 'Bahia Vista Resort' },
   { time: '7:00', meridiem: 'PM', label: 'Toasts, first dance & games' },
   { time: '8:00', meridiem: 'PM', label: 'Dancing until nine' },
 ];
@@ -99,44 +99,74 @@ export const storyBeats = [
 ];
 
 export const palette = [
-  { name: 'Clay', hex: '#b3948a' },
-  { name: 'Pale Blush', hex: '#e6d7d0' },
-  { name: 'Gardenia', hex: '#efe7e0', border: '#dccfc6' },
-  { name: 'Latte', hex: '#d4c2aa' },
-  { name: 'Champagne', hex: '#c2a06b' },
-  { name: 'Espresso', hex: '#3b2f2c' },
+  { name: 'Beige', hex: '#d8c6aa' },
+  { name: 'Cream', hex: '#f1e7d4', border: '#dccfc6' },
+  { name: 'Blush', hex: '#e6c3ba' },
 ];
 
 export const looks = [
-  { src: '/attire/look-1.svg', alt: 'Linen suit in latte with a clay tie', label: 'Latte linen, clay tie' },
-  { src: '/attire/look-2.svg', alt: 'Satin slip dress in pale blush', label: 'Slip dress, pale blush' },
-  { src: '/attire/look-3.svg', alt: 'Flowing gown in dusty clay', label: 'Flowing, in clay' },
-  { src: '/attire/look-4.svg', alt: 'Champagne shirt with espresso trousers', label: 'Champagne & espresso' },
+  { src: '/attire/look-1.svg', alt: 'Linen suit in beige with a blush tie', label: 'Beige linen, blush tie' },
+  { src: '/attire/look-2.svg', alt: 'Satin slip dress in blush', label: 'Slip dress, blush' },
+  { src: '/attire/look-3.svg', alt: 'Flowing gown in beige', label: 'Flowing, in beige' },
+  { src: '/attire/look-4.svg', alt: 'Cream shirt with beige trousers', label: 'Cream & beige' },
 ];
 
 export const parents = {
-  bride: ['Mother of the Bride', 'Father of the Bride'],
-  groom: ['Antonio Patalinghug Jr.', 'Marilyn Patalinghug'],
+  bride: ['Mr. Raul P. Gallares', 'Mrs. Gemma H. Gallares'],
+  groom: ['Mr. Antonio M. Patalinghug Jr.', 'Mrs. Marilyn D. Patalinghug'],
 };
 
 export const roles: { title: string; names: string[]; lead?: boolean }[] = [
-  { title: 'Matron of Honor', names: ['Matron of Honor'], lead: true },
-  { title: 'Best Man', names: ['Best Man'], lead: true },
-  { title: 'Bridesmaids', names: ['Bridesmaid 1', 'Bridesmaid 2', 'Bridesmaid 3', 'Bridesmaid 4', 'Bridesmaid 5'] },
-  { title: 'Groomsmen', names: ['Groomsman 1', 'Groomsman 2', 'Groomsman 3', 'Groomsman 4', 'Groomsman 5'] },
-  { title: 'Flower Girls', names: ['Flower Girl 1', 'Flower Girl 2'] },
-  { title: 'Flower Ladies', names: ['Flower Lady 1', 'Flower Lady 2'] },
-  { title: 'Bearers', names: ['Ring Bearer', 'Coin Bearer'] },
+  { title: 'Maid of Honor', names: ['Jelenie H. Gallares'], lead: true },
+  { title: 'Best Man', names: ['Solomon John B. Ybañez'], lead: true },
+  { title: 'Bridesmaids', names: ['Daniela Mariz Peñaranda', 'Precious San Orcales', 'Donavie Baterna', 'Jan Ryxza C. Gallares'] },
+  { title: 'Groomsmen', names: ['Ramil F. Quijano', 'Christopher James F. Abilong', 'Elmer H. Jose', 'Joshua G. Estrella'] },
+  { title: 'Flower Girls', names: ['Janiela H. Gallares', 'Luna Scarlet Jose', 'Nathalie Faith V. Madale'] },
+  { title: 'Bible Bearer', names: ['Arjon D. Gallares'] },
+  { title: 'Ring Bearer', names: ['Aiden Jay G. Alowa'] },
+  { title: 'Coin Bearer', names: ['Elijah I. Gutierrez'] },
 ];
 
-export const principalSponsors: [string, string][] = Array.from({ length: 15 }, (_, i) => [
-  `Ninang ${i + 1}`,
-  `Ninong ${i + 1}`,
-]);
+export const principalSponsors: [string, string][] = [
+  ['Hon. Wilton T. Kho', 'Hon. Kristine Salve Hao-Kho'],
+  ['Kris Gerard A. Martinez', 'Maricar B. Butalid'],
+  ['Hon. Alvin C. Adoptante', 'Ma. Cristina R. Adoptante'],
+  ['Hon. Conrad Merdegia', 'Hermilina P. Dimitiman'],
+  ['Emiliano Bulanon', 'Hon. Ines Soco'],
+  ['Bernabe Patalinghug', 'Gleena Patalinghug'],
+  ['Engr. Ruel Gallares', 'Rizza Gallares'],
+  ['Vicente Gonzales', 'Cherry B. Pedrera'],
+  ['Ferdinand Bogavil', 'Jennie Verdida'],
+  ['Oscar Hermosa', 'Jingly C. Gentiles'],
+  ['Eddie L. Ramones', 'Salve L. Mendez'],
+  ['Bong Tumambing', 'Richelle V. Dolores'],
+  ['Hon. Pablito Lomotos', 'Crispina Michelle R. Tulod'],
+  ['Christopher Cuñado', 'Analiza Ybañez'],
+  ['Hon. Jeffrey Justin T. Talisic', 'Maria Francel C. Valencia'],
+  ['PMaj. Mark Jason H. Garcia', 'Rosenie J. Loberiano'],
+  ['Hon. Wilson Ang', 'Atty. Nerissa Herrera-Pagusara'],
+  ['Marlon Aplacador', 'Ma. Lourdes D. Alerta'],
+];
 
-export const secondarySponsors = [
-  { role: 'Candle', pair: ['Candle Sponsor 1', 'Candle Sponsor 2'] },
-  { role: 'Veil & Cord', pair: ['Veil & Cord Sponsor 1', 'Veil & Cord Sponsor 2'] },
+export const secondarySponsors: { role: string; names: string[] }[] = [
+  { role: 'Candle', names: ['Mr. and Mrs. Jay Gepiga'] },
+  { role: 'Veil', names: ['Mr. and Mrs. Norman Breech Z. Legaspi'] },
+  { role: 'Cord', names: ['Mr. and Mrs. Alvin Devanadera'] },
+];
+
+export const massOfferers: { role: string; names: string[] }[] = [
+  { role: 'Chalice', names: ['Mr. and Mrs. Richard Hermosa'] },
+  { role: 'Candle', names: ['Mr. and Mrs. Jay B. Regalario'] },
+  { role: 'Bread and Wine', names: ['Mr. Jay Alowa and Ms. Jeanalyn Gallares', 'Mr. Mark Jayson C. Marfil and Ms. Princess RV Rañola'] },
+  {
+    role: 'Fruits',
+    names: [
+      'Mr. and Mrs. Jomar Gallares',
+      'Mr. and Mrs. John Rey Mallorca',
+      'Mr. Remar Gallares and Ms. Jovelyn Daboda',
+      'Mr. Mark Anthony Patalinghug',
+    ],
+  },
 ];
 
 export const photos = [

@@ -12,6 +12,8 @@ function NameList({ names }: { names: string[] }) {
 }
 
 export default function Entourage() {
+  const leads = roles.filter((r) => r.lead);
+  const party = roles.filter((r) => !r.lead);
   return (
     <Chapter
       id="entourage"
@@ -34,9 +36,18 @@ export default function Entourage() {
         </div>
       </div>
 
+      <div className="parents parents-honor">
+        {leads.map((r) => (
+          <div key={r.title}>
+            <h2>{r.title}</h2>
+            <NameList names={r.names} />
+          </div>
+        ))}
+      </div>
+
       <div className="roles">
-        {roles.map((r) => (
-          <div className={`role${r.lead ? ' role-lead' : ''}`} key={r.title}>
+        {party.map((r) => (
+          <div className="role" key={r.title}>
             <h2>{r.title}</h2>
             <NameList names={r.names} />
           </div>
