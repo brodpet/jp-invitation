@@ -31,7 +31,7 @@ export default function Attire() {
       <ul className="looks">
         {looks.map((l) => (
           <li className="look" key={l.src}>
-            <Image src={l.src} alt={l.alt} width={600} height={800} sizes="(min-width: 720px) 12rem, 45vw" loading="lazy" />
+            <Image src={l.src} alt={l.alt} width={1024} height={1536} sizes="(min-width: 720px) 12rem, 45vw" loading="lazy" />
             <span>{l.label}</span>
           </li>
         ))}

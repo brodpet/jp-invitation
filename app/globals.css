@@ -832,7 +832,7 @@ body.is-sealed [data-enter] .enter, body.is-sealed [data-enter] img { animation-
 .swatch b { font-size: .8125rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .looks { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; }
 .look { display: grid; gap: .6rem; }
-.look img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; background: var(--white); border-radius: 2px; }
+.look img { aspect-ratio: 2 / 3; object-fit: cover; width: 100%; height: auto; background: var(--white); border-radius: 2px; }
 .look span { font-size: .875rem; color: var(--ink-soft); }
 @media (max-width: 700px) { .looks { grid-template-columns: repeat(2, 1fr); } }
 

@@ -105,10 +105,10 @@ export const palette = [
 ];
 
 export const looks = [
-  { src: '/attire/look-1.svg', alt: 'Linen suit in beige with a blush tie', label: 'Beige linen, blush tie' },
-  { src: '/attire/look-2.svg', alt: 'Satin slip dress in blush', label: 'Slip dress, blush' },
-  { src: '/attire/look-3.svg', alt: 'Flowing gown in beige', label: 'Flowing, in beige' },
-  { src: '/attire/look-4.svg', alt: 'Cream shirt with beige trousers', label: 'Cream & beige' },
+  { src: '/attire/beige-suit-edited.png', alt: 'Beige suit with a white shirt, beige tie and brown belt', label: 'Beige suit, beige tie' },
+  { src: '/attire/slip-dress-blush-edited.png', alt: 'Blush satin slip dress with a cowl neckline and lace hem', label: 'Slip dress, blush' },
+  { src: '/attire/flowing-in-beige-edited.png', alt: 'One-shoulder beige chiffon gown with a flowing skirt', label: 'Flowing, in beige' },
+  { src: '/attire/cream-and-beige-edited.png', alt: 'Beige three-piece suit with a white shirt and brown tie', label: 'Cream & beige' },
 ];
 
 export const parents = {
