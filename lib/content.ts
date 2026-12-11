@@ -112,7 +112,7 @@ export const looks = [
 
 export const officiants = {
   celebrant: ['Rev. Fr. Cristino Y. Lobitaña III'],
-  concelebrants: ['Rev. Fr. Raymond Rhys A. Garrucho', 'Rev. Fr. Arnel C. Bruza', 'Rev. Fr. John Emerson Tepait'],
+  concelebrants: ['Rev. Fr. Raymond Rhys A. Garrucho', 'Rev. Fr. Arnel C. Bruza', 'Rev. Fr. John Emerson L. Tepait'],
 };
 
 export const parents = {
