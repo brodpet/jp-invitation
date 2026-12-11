@@ -12,10 +12,10 @@ export const event = {
   city: 'Cataingan',
   province: 'Masbate',
   rsvpBy: 'December 27, 2026',
-  startIso: '2027-01-09T06:00:00Z', // 2:00 PM PHT
-  endIso: '2027-01-09T13:00:00Z', // 9:00 PM PHT
-  startUtc: '20270109T060000Z',
-  endUtc: '20270109T130000Z',
+  startIso: '2027-01-09T01:00:00Z', // 9:00 AM PHT
+  endIso: '2027-01-09T08:00:00Z', // 4:00 PM PHT
+  startUtc: '20270109T010000Z',
+  endUtc: '20270109T080000Z',
 };
 
 export type Stop = {
@@ -30,37 +30,36 @@ export type Stop = {
 
 export const schedule: Stop[] = [
   {
-    time: '1:30',
-    meridiem: 'PM',
+    time: '8:30',
+    meridiem: 'AM',
     label: 'Guests arrive',
     venue: 'San Pedro Calungsod Parish Church',
-    note: 'Please be seated by 1:50. The bride walks in at two.',
+    note: 'Please be seated by 8:50. The bride walks in at nine.',
   },
   {
-    time: '2:00',
-    meridiem: 'PM',
+    time: '9:00',
+    meridiem: 'AM',
     label: 'Ceremony',
     venue: 'San Pedro Calungsod Parish Church',
     address: 'Sto. Niño, Cataingan, Masbate',
     mapsQuery: 'San Pedro Calungsod Parish Church Sto. Niño Cataingan Masbate',
   },
   {
-    time: '3:15',
-    meridiem: 'PM',
+    time: '10:15',
+    meridiem: 'AM',
     label: 'Photos in the churchyard',
     note: 'Family first, then the entourage, then everyone.',
   },
   {
-    time: '4:30',
-    meridiem: 'PM',
-    label: 'Cocktails',
+    time: '11:30',
+    meridiem: 'AM',
+    label: 'Reception & lunch',
     venue: 'Bahia Vista Resort',
     address: 'Curvada, Cataingan, Masbate',
     mapsQuery: 'Bahia Vista Resort Curvada Cataingan Masbate',
   },
-  { time: '5:30', meridiem: 'PM', label: 'Reception & dinner', venue: 'Bahia Vista Resort' },
-  { time: '7:00', meridiem: 'PM', label: 'Toasts, first dance & games' },
-  { time: '8:00', meridiem: 'PM', label: 'Dancing until nine' },
+  { time: '1:30', meridiem: 'PM', label: 'Toasts, first dance & games' },
+  { time: '2:30', meridiem: 'PM', label: 'Dancing until four' },
 ];
 
 export const venues = schedule.filter((s) => s.mapsQuery);
@@ -132,7 +131,7 @@ export const principalSponsors: [string, string][] = [
   ['Kris Gerard A. Martinez', 'Maricar B. Butalid'],
   ['Hon. Alvin C. Adoptante', 'Ma. Cristina R. Adoptante'],
   ['Hon. Conrad Merdegia', 'Hermilina P. Dimitiman'],
-  ['Emiliano Bulanon', 'Nerissa G. Cuñado'],
+  ['Emiliano Bulanon', 'Aiken Gonzales'],
   ['Bernabe Patalinghug', 'Gleena Patalinghug'],
   ['Engr. Ruel Gallares', 'Rizza Gallares'],
   ['Vicente Gonzales', 'Cherry B. Pedrera'],
@@ -164,7 +163,7 @@ export const massOfferers: { role: string; names: string[] }[] = [
       'Mr. and Mrs. Jomar Gallares',
       'Mr. and Mrs. John Rey Mallorca',
       'Mr. Remar Gallares and Ms. Jovelyn Daboda',
-      'Mr. Mark Anthony Patalinghug',
+      'Mr. Mark Anthony Patalinghug and Mr. John Anthony Patalinghug',
     ],
   },
 ];
