@@ -116,8 +116,8 @@ export const officiants = {
 };
 
 export const parents = {
-  bride: ['Mr. Raul P. Gallares', 'Mrs. Gemma H. Gallares'],
-  groom: ['Mr. Antonio M. Patalinghug Jr.', 'Mrs. Marilyn D. Patalinghug'],
+  bride: ['Mr. Raul Ponpon Gallares', 'Mrs. Gemma Hermosa Gallares'],
+  groom: ['Mr. Antonio Monterde Patalinghug Jr.', 'Mrs. Marilyn Dolores Patalinghug'],
 };
 
 export const roles: { title: string; names: string[]; lead?: boolean }[] = [
