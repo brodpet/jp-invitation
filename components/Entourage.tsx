@@ -1,5 +1,5 @@
 import Chapter from './Chapter';
-import { parents, roles } from '@/lib/content';
+import { officiants, parents, roles } from '@/lib/content';
 
 function NameList({ names }: { names: string[] }) {
   return (
@@ -25,6 +25,17 @@ export default function Entourage() {
         </>
       }
     >
+      <div className="parents">
+        <div>
+          <h2>Celebrant</h2>
+          <NameList names={officiants.celebrant} />
+        </div>
+        <div>
+          <h2>Concelebrants</h2>
+          <NameList names={officiants.concelebrants} />
+        </div>
+      </div>
+
       <div className="parents">
         <div>
           <h2>Parents of the Bride</h2>

@@ -110,6 +110,11 @@ export const looks = [
   { src: '/attire/cream-and-beige-edited.png', alt: 'Beige three-piece suit with a white shirt and brown tie', label: 'Cream & beige' },
 ];
 
+export const officiants = {
+  celebrant: ['Rev. Fr. Cristino Y. Lobitaña III'],
+  concelebrants: ['Rev. Fr. Raymond Rhys A. Garrucho', 'Rev. Fr. Arnel C. Bruza', 'Rev. Fr. John Emerson Tepait'],
+};
+
 export const parents = {
   bride: ['Mr. Raul P. Gallares', 'Mrs. Gemma H. Gallares'],
   groom: ['Mr. Antonio M. Patalinghug Jr.', 'Mrs. Marilyn D. Patalinghug'],
