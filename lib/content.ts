@@ -156,7 +156,7 @@ export const secondarySponsors: { role: string; names: string[] }[] = [
 export const massOfferers: { role: string; names: string[] }[] = [
   { role: 'Chalice', names: ['Mr. and Mrs. Richard Hermosa'] },
   { role: 'Candle', names: ['Mr. and Mrs. Jay B. Regalario'] },
-  { role: 'Bread and Wine', names: ['Mr. Jay Alowa and Ms. Jeanalyn Gallares', 'Mr. Mark Jayson C. Marfil and Ms. Princess RV Rañola'] },
+  { role: 'Bread and Wine', names: ['Mr. Jay Alowa and Ms. Jeanalyn Gallares', 'Mr. Mark Jayson C. Marfil and Ms. Princess RV Rañola', 'Mrs. Judy G. Hermosa and Mrs. Josephine H. Jose'] },
   {
     role: 'Fruits',
     names: [
