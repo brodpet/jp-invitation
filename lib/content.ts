@@ -104,10 +104,10 @@ export const palette = [
 ];
 
 export const looks = [
-  { src: '/attire/beige-suit-edited.png', alt: 'Beige suit with a white shirt, beige tie and brown belt', label: 'Beige suit, beige tie' },
-  { src: '/attire/slip-dress-blush-edited.png', alt: 'Blush satin slip dress with a cowl neckline and lace hem', label: 'Slip dress, blush' },
-  { src: '/attire/flowing-in-beige-edited.png', alt: 'One-shoulder beige chiffon gown with a flowing skirt', label: 'Flowing, in beige' },
-  { src: '/attire/cream-and-beige-edited.png', alt: 'Beige three-piece suit with a white shirt and brown tie', label: 'Cream & beige' },
+  { src: '/attire/beige-suit-edited.webp', alt: 'Beige suit with a white shirt, beige tie and brown belt', label: 'Beige suit, beige tie' },
+  { src: '/attire/slip-dress-blush-edited.webp', alt: 'Blush satin slip dress with a cowl neckline and lace hem', label: 'Slip dress, blush' },
+  { src: '/attire/flowing-in-beige-edited.webp', alt: 'One-shoulder beige chiffon gown with a flowing skirt', label: 'Flowing, in beige' },
+  { src: '/attire/cream-and-beige-edited.webp', alt: 'Beige three-piece suit with a white shirt and brown tie', label: 'Cream & beige' },
 ];
 
 export const officiants = {
