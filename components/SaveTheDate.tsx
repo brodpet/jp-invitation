@@ -22,7 +22,7 @@ export default function SaveTheDate() {
           ))}
           <li>
             <span className="label">Reply</span>
-            <b>By {event.rsvpBy.replace(', 2026', '')}</b>
+            <b>By {event.rsvpBy.replace(`, ${event.year}`, '')}</b>
             <a className="link-line" href={calendarHref()} download="antonio-axzel-wedding.ics">
               Add the day to your calendar
             </a>

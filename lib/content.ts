@@ -11,7 +11,7 @@ export const event = {
   year: '2027',
   city: 'Cataingan',
   province: 'Masbate',
-  rsvpBy: 'December 27, 2026',
+  rsvpBy: 'January 3, 2027',
   startIso: '2027-01-09T01:00:00Z', // 9:00 AM PHT
   endIso: '2027-01-09T08:00:00Z', // 4:00 PM PHT
   startUtc: '20270109T010000Z',
